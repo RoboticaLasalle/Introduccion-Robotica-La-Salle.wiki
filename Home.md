@@ -21,9 +21,9 @@ Arduino es una plataforma de hardware de código abierto (open-source). Su idea 
 
 El programa que vamos a hacer va a mostrar el mensaje «¡Hola mundo!» por pantalla y a encender un segundo y apagar durante otro segundo el led incorporado en la placa.
 
-`void setup() 
+`void setup()`
 
-{
-  pinMode(LED_BUILTIN, OUTPUT);//Inicializamos el led incorporado en la propia placa como una salida  
+`{`
+  `pinMode(LED_BUILTIN, OUTPUT);//Inicializamos el led incorporado en la propia placa como una salida ` 
   Serial.begin(9600);//Inicializamos el puerto serie como salida para poder ver mensajes en el monitor del mencionado puerto serie a 9600 baudios
 }`
