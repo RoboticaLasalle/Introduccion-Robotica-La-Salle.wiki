@@ -5,4 +5,9 @@ Hoy en día la Robotica juega un papel muy importante en el mundo y te tenemos u
 
 ![Robots en el Mundo](https://www.computerworld.es/archivos/201707/robots.jpg)
 
-Una respuesta frecuente sería NO sin embargo la respuesta con mayor probabilidad es SI y la razón es que vivimos en un mundo conectado y la mayor parte de
+En este repositorio te enseñaremos a 
+
+- Usar el IDE de Arduino
+- Programación en Arduino
+- Uso de Librerías en Arduino
+- Sensores y Actuadores en Arduino
